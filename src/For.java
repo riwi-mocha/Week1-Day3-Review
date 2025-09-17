@@ -1,4 +1,4 @@
-public class Loops{
+public class For{
     public static void main(String[] args) {
         int rows = 4; 
 
